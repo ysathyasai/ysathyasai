@@ -137,8 +137,8 @@ ysathyasai.dev@gmail.com
     <img src="https://github-readme-stats.vercel.app/api?username=ysathyasai&show_icons=true&hide_border=false&border_color=ffffff&count_private=true&include_all_commits=true&number_format=long&theme=tokyonight&hide_title=true" height="100%" />
   </picture>
 </a>
-</td>
-<td colspan="3" align="center">
+</p>
+<p align="center">
 <a href="https://github.com/denvercoder1/github-readme-streak-stats">
   <picture>
     <source
@@ -152,9 +152,9 @@ ysathyasai.dev@gmail.com
 </a>
   <br/>
 
-  <p align="center">
- <img src="./fullyear.svg" alt="Calender" />
 </p>
+<p align="center">
+ <img src="./fullyear.svg" alt="Contribution calendar" />
 </p>
 
 
@@ -166,28 +166,24 @@ ysathyasai.dev@gmail.com
 
 <h1><img src="https://github.com/user-attachments/assets/4383a9bb-6588-47fa-a3f1-691604c92bdd" width="32px"> Top Languages:</h1>
 
-<h1 align="center">
-
 <p align="center">
- <img src="./languages.svg" Languages" />
+ <img src="./languages.svg" alt="Top languages" />
 </p>
-
-  </h1>
 
 <h1><img src="https://github.com/user-attachments/assets/20535d47-cf0b-4ab2-bed6-2bd3df465308" width="32px"> You can help me by Donating:</h1>
 
-<h1 align="center">
+<p align="center">
 
   <!-- Buy Me a Coffee -->
   <a href="https://buymeacoffee.com/ysathyasai" target="_blank">
     <img src="https://github.com/user-attachments/assets/a0e89abe-79a2-453a-bc9d-b7a11c0958e5" alt="Buy Me a Coffee" width="100" />
-
+  </a>
 
   <!-- Patreon -->
   <a href="https://patreon.com/YejjuSathyaSai" target="_blank">
     <img src="https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white" alt="Support me on Patreon" />
   </a>
-</h1>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ysathyasai/ysathyasai/output/github-snake-dark.svg" />
