@@ -1,4 +1,4 @@
-<h1 align="center">Hey <img src="https://github.com/user-attachments/assets/0b415b97-79bd-48e7-b00f-1e5f21b64637" width="30px">, I'm Sathya Sai<img src="https://github.com/user-attachments/assets/1ddd7bda-a1f8-4238-8d7b-3e43cadf7719" width="40px">!</h1>
+<h1 align="center">Hey <img src="https://github.com/user-attachments/assets/0b415b97-79bd-48e7-b00f-1e5f21b64637" width="30px" alt="">, I'm Sathya Sai<img src="https://github.com/user-attachments/assets/1ddd7bda-a1f8-4238-8d7b-3e43cadf7719" width="40px" alt="">!</h1>
 
 Hey, My Name is ```Yejju Sathya Sai```, I'm a 2nd year AI & ML student at Vallurupalli Nageswara Rao Vignana Jyothi Institute of Engineering & Technology <img src="https://github.com/user-attachments/assets/adf9a8cc-fd74-4a60-977e-11d0ac53cf6f" width="30px"> . I am a Tech Enthusiast. Looking forward to learning new skills and add them to the list.
 <br> <br>
@@ -8,7 +8,7 @@ Hey, My Name is ```Yejju Sathya Sai```, I'm a 2nd year AI & ML student at Vallur
   ![Image](https://github.com/user-attachments/assets/0b1f4b3d-e639-4b52-b184-fce0113c9a03)
 </h1>
 
-<h1><img src="https://github.com/user-attachments/assets/8298354a-bf7b-47b9-8029-d0539b190553" width="32px"> About Me:</h1>
+<h1><img src="https://github.com/user-attachments/assets/8298354a-bf7b-47b9-8029-d0539b190553" width="32px" alt=""> About Me:</h1>
 🚀 I’m a Linux user, AI & ML learner, and open-source contributor. 
 <img align='right' src="https://github.com/user-attachments/assets/39d3f182-59c8-4b46-8333-7c67b47e6b3b" width="225">
 <br>🔍 Currently exploring web development languages, and AI & ML Projects.
@@ -34,7 +34,7 @@ ysathyasai.dev@gmail.com
 - [StudyHub](https://github.com/ysathyasai/StudyHub): A team-built Flutter and Firebase app for study planning, notes, and academic tracking.
 - [Termux Guides](https://github.com/ysathyasai/Termux): Android terminal quickstarts for Linux tools, language environments, and backups.
 
-<h1><img src="https://github.com/user-attachments/assets/fbd828ad-134f-4357-b2eb-96c4d46d5f58" width="30px"> Socials:</h1>
+<h1><img src="https://github.com/user-attachments/assets/fbd828ad-134f-4357-b2eb-96c4d46d5f58" width="30px" alt=""> Socials:</h1>
 
 <div align="center">
 <a href="https://linkedin.com/in/ysathyasai" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
@@ -60,7 +60,7 @@ ysathyasai.dev@gmail.com
 <a href="https://bsky.app/profile/ysathyasai.bsky.social" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/a56711cb-edd8-40a4-a7e8-1d1868faaf96" alt="Bluesky" height="33" width="38" /></a>
 </div>
 
-<h1><img src="https://github.com/user-attachments/assets/b3b64835-04c7-4e1b-ac12-d5eb0d6a47be" width="32px"> Tech Stack:</h1>
+<h1><img src="https://github.com/user-attachments/assets/b3b64835-04c7-4e1b-ac12-d5eb0d6a47be" width="32px" alt=""> Tech Stack:</h1>
 
 <img align='right' src="https://github.com/user-attachments/assets/93db16fb-a070-423d-849b-c72db740dc95" width="350">
 <br>
@@ -114,7 +114,7 @@ ysathyasai.dev@gmail.com
 [![Bash](https://img.shields.io/badge/bash-%234EAA25.svg?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
 
 
-<h1><img src="https://github.com/user-attachments/assets/53d34d1c-f726-446e-a61a-86ea7daac437" width="30px"> GitHub Stats:</h1>
+<h1><img src="https://github.com/user-attachments/assets/53d34d1c-f726-446e-a61a-86ea7daac437" width="30px" alt=""> GitHub Stats:</h1>
 <br>
 <p align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
@@ -151,19 +151,19 @@ ysathyasai.dev@gmail.com
 </p>
 
 
-<h1><img src="https://github.com/user-attachments/assets/99a24fab-1cae-4fc8-8a04-7bf39c49da59" width="15px"> GitHub Metrics:</h1>
+<h1><img src="https://github.com/user-attachments/assets/99a24fab-1cae-4fc8-8a04-7bf39c49da59" width="15px" alt=""> GitHub Metrics:</h1>
 
 <p align="center">
  <img src="./github-metrics.svg" alt="Metrics" />
 </p>
 
-<h1><img src="https://github.com/user-attachments/assets/4383a9bb-6588-47fa-a3f1-691604c92bdd" width="32px"> Top Languages:</h1>
+<h1><img src="https://github.com/user-attachments/assets/4383a9bb-6588-47fa-a3f1-691604c92bdd" width="32px" alt=""> Top Languages:</h1>
 
 <p align="center">
  <img src="./languages.svg" alt="Top languages" />
 </p>
 
-<h1><img src="https://github.com/user-attachments/assets/20535d47-cf0b-4ab2-bed6-2bd3df465308" width="32px"> You can help me by Donating:</h1>
+<h1><img src="https://github.com/user-attachments/assets/20535d47-cf0b-4ab2-bed6-2bd3df465308" width="32px" alt=""> You can help me by Donating:</h1>
 
 <p align="center">
 
@@ -184,7 +184,7 @@ ysathyasai.dev@gmail.com
   <img alt="github-snake" src="https://raw.githubusercontent.com/ysathyasai/ysathyasai/output/github-snake.svg" />
 </picture>
 
-<h2><img src="https://github.com/user-attachments/assets/2a8442f7-6660-4671-8d55-6f89ef9fb37d" width="32px"> A Little Brain Teaser:</h2>
+<h2><img src="https://github.com/user-attachments/assets/2a8442f7-6660-4671-8d55-6f89ef9fb37d" width="32px" alt=""> A Little Brain Teaser:</h2>
 
 If you've made it this far, here's something [special](https://gist.github.com/ysathyasai/4791099196b95935e18c8752e4346fb5) for the curious minds or even [this](https://gist.github.com/ysathyasai/8b0ef6dcc56565adaacabc3984731300.js) if you don't have a life 🧠
 
@@ -195,7 +195,7 @@ If you've made it this far, here's something [special](https://gist.github.com/y
 </a> <img src="https://media.giphy.com/media/dxn6fRlTIShoeBr69N/giphy.gif" width="30">
 </h2>
 
-<h1 align="center"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=3000&height=50&duration=1750&pause=1500&color=1A9FFF&width=120&lines=Thank+you!"></h1>
+<h1 align="center"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=3000&height=50&duration=1750&pause=1500&color=1A9FFF&width=120&lines=Thank+you!" alt="Thank you!"></h1>
 
 
 <!---
