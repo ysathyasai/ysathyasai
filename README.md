@@ -28,6 +28,12 @@ ysathyasai.dev@gmail.com
 ```
 
 
+## Selected projects
+
+- [Night Shift Portfolio](https://github.com/ysathyasai/night-shift-portfolio): A Three.js city you can drive through, with a static portfolio view and an on-demand Stockfish chess opponent.
+- [StudyHub](https://github.com/ysathyasai/StudyHub): A team-built Flutter and Firebase app for study planning, notes, and academic tracking.
+- [Termux Guides](https://github.com/ysathyasai/Termux): Android terminal quickstarts for Linux tools, language environments, and backups.
+
 <h1><img src="https://github.com/user-attachments/assets/fbd828ad-134f-4357-b2eb-96c4d46d5f58" width="30px"> Socials:</h1>
 
 <div align="center">
