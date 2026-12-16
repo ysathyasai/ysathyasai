@@ -31,27 +31,27 @@ ysathyasai.dev@gmail.com
 <h1><img src="https://github.com/user-attachments/assets/fbd828ad-134f-4357-b2eb-96c4d46d5f58" width="30px"> Socials:</h1>
 
 <div align="center">
-<a href="https://linkedin.com/in/ysathyasai" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ysathyasai" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/30141912/yejju-sathya-sai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/6481bb4a-d349-4877-a68f-e06cb9d938d9" alt="ysathyasai" height="35" width="40" /></a>
-<a href="https://dev.to/ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/ba8ff24b-4b45-4fa3-947a-974ae4a4724c" alt="ysathyasai" height="40" width="40" /></a>
-<a href="https://ysathyasai.medium.com/" target="_blank"><img align="center" src="https://github.com/Srish-ty/Srish-ty/assets/68679980/4971616b-63d4-4bd0-909d-c9176b8653ba" alt="ysathyasai" height="35" width="40" /></a>
-<a href="https://hashnode.com/@ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/2d166ee5-82a3-4126-a792-19971aa9cf5d" alt="ysathyasai" height="37" width="37" /></a>
-<a href="https://youtube.com/@ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/f92db1c0-cda8-4743-b503-74a6046760d5" alt="ysathyasai" height="31" width="36" /></a>
-<a href="https://codepen.io/ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/cd0a5b6d-d49e-4692-9d2b-64c707a1da43" alt="ysathyasai" height="35" width="30" /></a>
-<a href="https://www.behance.net/ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/50b49a31-c664-4eab-b5fe-a7851bb6fb56" alt="ysathyasai" height="35" width="35" /></a>
-<a href="https://leetcode.com/u/ysathyasai/" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/1c1379a6-bd9f-408b-8022-150feba20f0d" alt="ysathyasai" height="40" width="45" /></a>
-<a href="https://www.codechef.com/users/ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/df7ff386-c528-474c-b4f5-7773354f5721" alt="ysathyasai" height="40" width="45" /></a>
-<a href="https://www.hackerrank.com/yejjusatyasai201" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/be572503-603a-4252-9bf1-4248bb1951d5" alt="ysathyasai" height="42" width="42" /></a>
-<a href="https://kaggle.com/ysathyasai" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="ysathyasai" height="30" width="40" /></a>
-<a href="https://dribbble.com/ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/2714b8cb-9f27-48bf-a91f-e0873f6f1544" alt="ysathyasai" height="40" width="40" /></a>
+<a href="https://linkedin.com/in/ysathyasai" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+<a href="https://stackoverflow.com/users/30141912/yejju-sathya-sai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/6481bb4a-d349-4877-a68f-e06cb9d938d9" alt="Stack Overflow" height="35" width="40" /></a>
+<a href="https://dev.to/ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/ba8ff24b-4b45-4fa3-947a-974ae4a4724c" alt="DEV Community" height="40" width="40" /></a>
+<a href="https://ysathyasai.medium.com/" target="_blank"><img align="center" src="https://github.com/Srish-ty/Srish-ty/assets/68679980/4971616b-63d4-4bd0-909d-c9176b8653ba" alt="Medium" height="35" width="40" /></a>
+<a href="https://hashnode.com/@ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/2d166ee5-82a3-4126-a792-19971aa9cf5d" alt="Hashnode" height="37" width="37" /></a>
+<a href="https://youtube.com/@ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/f92db1c0-cda8-4743-b503-74a6046760d5" alt="YouTube" height="31" width="36" /></a>
+<a href="https://codepen.io/ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/cd0a5b6d-d49e-4692-9d2b-64c707a1da43" alt="CodePen" height="35" width="30" /></a>
+<a href="https://www.behance.net/ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/50b49a31-c664-4eab-b5fe-a7851bb6fb56" alt="Behance" height="35" width="35" /></a>
+<a href="https://leetcode.com/u/ysathyasai/" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/1c1379a6-bd9f-408b-8022-150feba20f0d" alt="LeetCode" height="40" width="45" /></a>
+<a href="https://www.codechef.com/users/ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/df7ff386-c528-474c-b4f5-7773354f5721" alt="CodeChef" height="40" width="45" /></a>
+<a href="https://www.hackerrank.com/yejjusatyasai201" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/be572503-603a-4252-9bf1-4248bb1951d5" alt="HackerRank" height="42" width="42" /></a>
+<a href="https://kaggle.com/ysathyasai" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="Kaggle" height="30" width="40" /></a>
+<a href="https://dribbble.com/ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/2714b8cb-9f27-48bf-a91f-e0873f6f1544" alt="Dribbble" height="40" width="40" /></a>
 
-<a href="https://x.com/ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/5941e48d-c5fe-44c6-a1e0-58555a66f548" alt="ysathyasai" height="40" width="40" /></a>
-<a href="https://instagram.com/ysathyasai" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ysathyasai" height="30" width="40" /></a>
-<a href="https://facebook.com/ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/001b50ee-6741-4dae-b1cb-89d4bf8deadc" alt="ysathyasai" height="45" width="50" /></a>
-<a href="https://reddit.com/user/y_sathya_sai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/48b8da98-74e0-4e90-b8c3-117f7894e72c" alt="y_sathya_sai" height="30" width="30" /></a>
-<a href="https://discord.com/users/1271371075799744535" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/a52ee56a-0ae1-4a30-82ef-19797844f46e" alt="ysathyasai" height="50" width="55" /></a>
-<a href="https://mastodon.social/@ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/7cf78cfd-bd77-40e6-9cfe-96b9365e2cc4" alt="ysathyasai" height="30" width="35" /></a>
-<a href="https://bsky.app/profile/ysathyasai.bsky.social" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/a56711cb-edd8-40a4-a7e8-1d1868faaf96" alt="ysathyasai" height="33" width="38" /></a>
+<a href="https://x.com/ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/5941e48d-c5fe-44c6-a1e0-58555a66f548" alt="X" height="40" width="40" /></a>
+<a href="https://instagram.com/ysathyasai" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
+<a href="https://facebook.com/ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/001b50ee-6741-4dae-b1cb-89d4bf8deadc" alt="Facebook" height="45" width="50" /></a>
+<a href="https://reddit.com/user/y_sathya_sai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/48b8da98-74e0-4e90-b8c3-117f7894e72c" alt="Reddit" height="30" width="30" /></a>
+<a href="https://discord.com/users/1271371075799744535" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/a52ee56a-0ae1-4a30-82ef-19797844f46e" alt="Discord" height="50" width="55" /></a>
+<a href="https://mastodon.social/@ysathyasai" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/7cf78cfd-bd77-40e6-9cfe-96b9365e2cc4" alt="Mastodon" height="30" width="35" /></a>
+<a href="https://bsky.app/profile/ysathyasai.bsky.social" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/a56711cb-edd8-40a4-a7e8-1d1868faaf96" alt="Bluesky" height="33" width="38" /></a>
 </div>
 
 <h1><img src="https://github.com/user-attachments/assets/b3b64835-04c7-4e1b-ac12-d5eb0d6a47be" width="32px"> Tech Stack:</h1>
