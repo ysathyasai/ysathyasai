@@ -126,19 +126,6 @@ ysathyasai.dev@gmail.com
   
 </p>
 <p align="center">
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <picture>
-    <source
-      srcset="https://github-readme-stats.vercel.app/api?username=ysathyasai&show_icons=true&hide_border=false&border_color=ffffff&count_private=true&include_all_commits=true&number_format=long&theme=tokyonight&hide_title=true"
-      media="(prefers-color-scheme: dark)" />
-    <source
-      srcset="https://github-readme-stats.vercel.app/api?username=ysathyasai&show_icons=true&hide_border=false&border_color=ffffff&count_private=true&include_all_commits=true&number_format=long&theme=tokyonight&hide_title=true"
-      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
-    <img src="https://github-readme-stats.vercel.app/api?username=ysathyasai&show_icons=true&hide_border=false&border_color=ffffff&count_private=true&include_all_commits=true&number_format=long&theme=tokyonight&hide_title=true" height="100%" />
-  </picture>
-</a>
-</p>
-<p align="center">
 <a href="https://github.com/denvercoder1/github-readme-streak-stats">
   <picture>
     <source
