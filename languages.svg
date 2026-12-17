@@ -16,16 +16,16 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 12mb of code in 1341 edited files across 140 commits</small>
+                <small>estimation from 12mb of code in 1369 edited files across 141 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="156.11307312332363" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="156.11307312332363" y="0" width="136.53210026286288" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="292.6451733861865" y="0" width="121.16104272765187" height="8" fill="#00B4AB"/>
-                    <rect mask="url(#languages-bar)" x="413.8062161138384" y="0" width="46.19378388616163" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="156.11229304966807" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="156.11229304966807" y="0" width="135.90290330320724" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="292.01519635287536" y="0" width="120.60268202298114" height="8" fill="#00B4AB"/>
+                    <rect mask="url(#languages-bar)" x="412.61787837585644" y="0" width="47.38212162414354" height="8" fill="#b07219"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -37,8 +37,8 @@
                                 Python
                             </div>
                             <small>
-                                <div>21.6k lines</div>
-                                <div>886 kB</div>
+                                <div>21.7k lines</div>
+                                <div>891 kB</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -75,8 +75,8 @@
                                 Java
                             </div>
                             <small>
-                                <div>7.11k lines</div>
-                                <div>262 kB</div>
+                                <div>7.33k lines</div>
+                                <div>270 kB</div>
                             </small>
                         </div>
                     </section>
